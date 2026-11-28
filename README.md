@@ -253,7 +253,7 @@ Gain more experience using register and memory debugging tools.
 - Gaster, B. R. *Introduction to Assembly Programming*. UWE Bristol, lecture slides, particularly slides 11–12, 18–22.
 - Supplied `asm_io.asm` and `asm_io.inc` library files, associated with *PC Assembly Language*.
 
-ChatGPT provided terminal commands, substantial source code and modifications, debugging explanations, test cases, Makefile guidance and a draft of this documentation. The screenshots record the actual server executions. The assessment permits AI to support learning but prohibits reliance on AI to complete the work. Review the code and documentation against this requirement and consult the module guidance before submission.
+ChatGPT provided terminal commands, substantial source code and modifications, debugging explanations, test cases, Makefile guidance and a draft of this documentation. The screenshots record the actual server executions. The assessment permits AI to support learning but prohibits reliance on AI to complete the work. 
 
 ## 9. Collaboration
 
