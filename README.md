@@ -233,4 +233,7 @@ Intermediate evidence is preserved in `screenshots/practice/` and `screenshots/t
 
 ChatGPT provided terminal commands, substantial source code and modifications, debugging explanations, test cases, Makefile guidance and a draft of this documentation. The screenshots record the actual server executions. The assessment permits AI to support learning but prohibits reliance on AI to complete the work. Review the code and documentation against this requirement and consult the module guidance before submission.
 
-[Add accurate details of any people you worked with, or state that there was no student collaboration if true.]
+## 9. Collaboration
+
+No collaboration with other students took place during
+this worksheet. AI assistance is disclosed in Section 8.
