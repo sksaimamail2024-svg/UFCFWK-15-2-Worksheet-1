@@ -223,7 +223,29 @@ Intermediate evidence is preserved in `screenshots/practice/` and `screenshots/t
 
 ## 7. Personal reflection
 
-[Complete your own reflection before submission: explain how memory operands differ from addresses, how you reasoned about the loop bounds, and what you learned from one debugging issue. Describe which parts you can independently reproduce and what you would improve.]
+This worksheet introduced me to low-level programming using 32-bit x86 assembly and NASM. Compared with C programming in Worksheet 0, assembly required more attention to registers, memory addresses and the individual instructions executed by the processor.
+
+The integer addition exercises helped me understand the difference between loading a memory address and accessing the value stored at that address. I also explored how assembly programs can communicate with C through the driver function and the supplied assembly I/O library.
+
+The welcome message program demonstrated how conditional jumps and loops can replace high-level programming structures. Testing the boundary values of 50, 51, 99 and 100 was particularly useful for verifying the comparison logic.
+
+During the array summation exercise, I initially used an array size of 10 instead of 100, which produced a result of 55. After correcting the array size, the program returned the required result of 5050. The range summation exercise further demonstrated the importance of zero-based indexing and validating inputs before accessing memory.
+
+Another issue encountered was the linker warning regarding executable stack permissions. Adding the -Wl,-z,noexecstack option resolved the warning, and the updated permissions were verified using readelf.
+
+The Makefile exercise demonstrated how automated compilation reduces repetitive work and improves dependency management. Incremental build testing confirmed that modifying one source file only required rebuilding the affected program.
+
+Overall, this worksheet provided practical experience with assembly programming, memory manipulation, debugging, input validation and automated builds. These concepts form an important foundation for developing a small operating system in Worksheet 2.
+
+Areas for Further Improvement
+
+Develop greater independence in writing assembly instructions.
+
+Improve understanding of stack management and calling conventions.
+
+Implement stricter input validation and arithmetic overflow detection.
+
+Gain more experience using register and memory debugging tools.
 
 ## 8. References and assistance
 
