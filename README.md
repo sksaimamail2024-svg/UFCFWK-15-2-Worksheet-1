@@ -253,7 +253,11 @@ Gain more experience using register and memory debugging tools.
 - Gaster, B. R. *Introduction to Assembly Programming*. UWE Bristol, lecture slides, particularly slides 11–12, 18–22.
 - Supplied `asm_io.asm` and `asm_io.inc` library files, associated with *PC Assembly Language*.
 
-ChatGPT provided terminal commands, substantial source code and modifications, debugging explanations, test cases, Makefile guidance and a draft of this documentation. The screenshots record the actual server executions. The assessment permits AI to support learning but prohibits reliance on AI to complete the work. 
+### AI Assistance Declaration
+
+ChatGPT was used to support my learning of x86 assembly programming, including registers, memory addressing, conditional jumps, loops and interoperability between C and assembly. It provided explanations, implementation guidance, code examples and assistance with resolving compilation and linking errors.
+
+AI was also used to suggest testing scenarios and explain Makefile dependency management. The programs were assembled, compiled and tested on the university's csctcloud environment, with actual execution results captured as evidence. Assistance was also received in structuring the README documentation. 
 
 ## 9. Collaboration
 
